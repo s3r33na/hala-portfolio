@@ -1,1 +1,48 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles */
+@import "tailwindcss";
+
+@theme {
+  /* Custom color palette */
+  --color-jacarta: #3A345B;
+  --color-queen-pink: #F3C8DD;
+  --color-middle-purple: #D183A9;
+  --color-old-lavender: #71557A;
+  --color-brown-chocolate: #4B1535;
+    --color-light-pink: #fff3f6;
+  /* Font */
+  --font-sans: "Inter", sans-serif;
+  --color-text: #6b4c54;
+}
+
+html{
+    scroll-behavior: smooth;
+      scrollbar-width: thin;
+  scrollbar-color: #f3c8dd #fcf5f7;
+}
+/* Base styles */
+@layer base {
+  body {
+    @apply bg-light-pink text-text antialiased;
+  }
+}
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px; /* Makes it sleek and thin */
+}
+
+/* The track (background) of the scrollbar */
+::-webkit-scrollbar-track {
+  background: #fcf5f7; /* Matches your soft background */
+}
+
+/* The draggable handle */
+::-webkit-scrollbar-thumb {
+  background: #f3c8dd; /* Queen Pink */
+  border-radius: 20px; /* Makes it perfectly rounded */
+  border: 2px solid #fcf5f7; /* Creates a tiny gap so it looks floating */
+}
+
+/* When hovering over the handle */
+::-webkit-scrollbar-thumb:hover {
+  background: #d183a9; /* Darkens to Middle Purple on hover */
+}

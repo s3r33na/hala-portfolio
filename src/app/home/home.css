@@ -1,0 +1,27 @@
+/* project-showcase.component.css */
+
+/* Define the base styles for your cards */
+.project-card {
+  border: 1px solid rgba(243, 200, 221, 0.2); /* Subtle Queen Pink border */
+}
+
+/* Custom class to create the glowing effect */
+/* Based on the color palette in your picture */
+/* Custom class applied via TS on hover for the glow effect */
+.card-glow {
+  box-shadow:
+    0 0 15px 5px rgba(213, 179, 195, 0.4), /* Middle Purple soft outer */
+    0 0 40px 10px rgba(243, 200, 221, 0.3), /* Queen Pink outer softer */
+    inset 0 0 10px 2px rgba(75, 21, 53, 0.05); /* Very subtle inner shadow */
+  border-color: rgba(243, 200, 221, 0.8) !important; /* Highlights the border slightly */
+}
+/* Style the entire body with a custom cursor */
+body {
+  /* Requires a tiny 32x32 transparent PNG crosshair/star */
+  cursor: url('/pixel-cat.png'), crosshair;
+}
+
+/* Also make sure our cat guardian itself has pointer-events: none */
+#mouseGuardian img {
+    pointer-events: none;
+}
